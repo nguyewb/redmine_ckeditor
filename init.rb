@@ -8,7 +8,7 @@ Redmine::Plugin.register :redmine_ckeditor do
   description 'This is a CKEditor plugin for Redmine'
   version '2.0.1-fork.1'
   requires_redmine :version_or_higher => '6.1.0'
-  url 'https://github.com/michaelkalus/redmine_ckeditor5'
+  url 'https://github.com/redmine-friendly/redmine_ckeditor5'
 
   settings(:partial => 'settings/ckeditor')
 

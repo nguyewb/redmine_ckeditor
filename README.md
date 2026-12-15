@@ -9,7 +9,7 @@ It shares no code with the previous plugin.
 
 ## Fork changes
 
-This fork (`michaelkalus/redmine_ckeditor5`, version `2.0.1-fork.1`) keeps the
+This fork (`redmine-friendly/redmine_ckeditor5`, version `2.0.1-fork.1`) keeps the
 plugin id `redmine_ckeditor` and the formatter name `CKEditor`, so it replaces
 the upstream plugin (or the older CKEditor 4 plugin) in place and existing
 content keeps working.
